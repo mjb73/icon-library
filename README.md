@@ -6,6 +6,8 @@ colour, optional grayscale, shape (squircle / circle / square / full), optional
 label, icon scale and rotation — rendered at 1024², previewed at 200 px, exported
 as a ready icon set.
 
+**Repo:** [github.com/mjb73/icon-library](https://github.com/mjb73/icon-library) (public)
+
 Sibling app to Icon Studio (:7895), which generates icon *artwork* with FLUX. This one
 takes existing open-source *glyphs* and composes them.
 
@@ -249,3 +251,12 @@ standalone use.
 The app's code is MIT — see `LICENSE`. Bundled icons, fonts and wheels keep their
 own licences; see `THIRD-PARTY-NOTICES.md` and the `licenses/` folders under
 `static/fonts/`.
+
+## Backup
+
+**Last backup:** 2026-12-14 07:14 (hourly) · 2026-12-13 20:25 (48 h) · 2026-12-07 16:44 (weekly) · 2026-11-26 15:43 (GitHub)
+
+- Mirrored off-machine hourly to `mjb_server@oldmacmini:/home/mjb_server/backups/python-project-backups/icon-library/` — venvs, `.git`, `__pycache__` and logs excluded; full copies land in `python-project-backup-48H/` and `python-project-backup-weekly/` beside it
+- Second copy pulled hourly by oldmacmini's own Backup Sync to `/mnt/storage/python project backups/icon-library/`, with its own 48 h and weekly full copies
+- Source tree `~/personal-files/python-projects/icon-library`
+- Code is in the GitHub repo `mjb73/icon-library`, last pushed 2026-11-26 15:43 by the weekly git-push job
